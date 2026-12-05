@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@import 'tailwind-animations';
+
+
+/* Define our theme */
+@theme {
+
+
+    /* Backgrounds */
+    --color-background: #0D0D0F;
+    --color-surface: #19191D;
+
+    /* Text */
+    --color-primary: #FFFFFF;
+    --color-secondary: #A1A1AA;
+
+    /* Brand */
+    --color-accent: #E6D709;
+
+}
+
+@layer base{
+
+    body{ 
+        @apply bg-background;
+    }
+
+    h1,
+    h2,
+    h3{
+        @apply text-primary;
+    }
+
+}
+
+
+@utility border-gray{
+    @apply border-secondary/22 border-[1px] rounded-sm;
+}
+@utility page-container {
+    @apply mx-5 w-full md:mx-12;
+}
+
+@layer components{
+    .btn{
+        @apply block cursor-pointer bg-surface text-white text-center py-2 px-4 rounded-sm md:w-fit;
+    }
+
+
+    .btn-filter{
+        @apply  bg-surface text-white; 
+    }
+
+    .btn-secondery{
+        @apply border-gray;
+    }
+
+    .btn-primary{
+        @apply block bg-accent text-background font-medium;
+    }
+
+    .btn-filter--active{
+        @apply bg-accent text-background;
+    }
+    .favorite-btn{
+        @apply text-primary cursor-pointer mr-1 bg-background/50 rounded-sm px-1;
+    }
+
+}
+

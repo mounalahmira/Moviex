@@ -78,6 +78,12 @@
                font-medium text-sm
                transition-colors hover:brightness-110;
     }
+    .page-link{
+        @apply py-2 font-semibold text-secondary transition-colors hover:text-primary
+    }
+    .active{
+        @apply relative py-2 font-semibold text-accent after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-accent
+    }
 
 }
 

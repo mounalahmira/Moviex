@@ -16,6 +16,8 @@
     />
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/images/favicon-32x32.png" />
+    <!-- JS -->
+     <script defer type="module" src="./js/main.js"></script>
   </head>
 
   <body>
@@ -127,7 +129,7 @@
       </div>
       <!-- Filters -->
       <!-- Featured Movie -->
-      <section
+      <!-- <section
         class="featured-movie flex justify-between flex-col my-7 p-3 w-fill bg-surface border-gray md:flex-row-reverse"
       >
         <img
@@ -153,11 +155,23 @@
             <button class="btn btn-secondery">Add to Favorites</button>
           </div>
         </div>
-      </section>
+      </section> -->
       <!-- Featured Movie -->
 
+      <!-- Search for Movies -->
+      <section class="movies-section mt-3">
+        <div class="search-msg"></div>
+
+        <div
+          id="searchforMovies"
+          class="movies-grid my-3 grid gap-4 grid-cols-2 md:grid-cols-6"
+        >
+          <!-- Movies will be displayed here -->
+        </div>
+      </section>
+      <!-- //Search for Movies -->
       <!-- Popular Movies -->
-      <section class="movies-section">
+      <section class="movies-section mt-3">
         <h2 class="font-semibold text-3xl">Popular Movies</h2>
 
         <div
@@ -167,9 +181,9 @@
           <!-- Movies will be displayed here -->
         </div>
       </section>
-      <!-- Popular Movies -->
+      <!-- //Popular Movies -->
       <!-- TopRated Movies -->
-      <section class="movies-section">
+      <section class="movies-section mt-3">
         <h2 class="font-semibold text-3xl">Top Rated</h2>
 
         <div
@@ -177,7 +191,7 @@
           class="movies-grid my-3 grid gap-4 grid-cols-2 md:grid-cols-6"
         >
           <!-- Movies will be displayed here -->
-          <div
+          <!-- <div
             class="card p-1 transition duration-300 ease-in-out hover:bg-surface hover:border-gray"
           >
             <div class="card-header relative">
@@ -198,8 +212,6 @@
                 >
                   <i class="fa-regular fa-heart"></i>
                 </button>
-
-                <!-- <i class="fa-solid fa-heart"></i> -->
               </div>
               <img
                 class="w-full h-[216px] bg-surface rounded-sm border-none"
@@ -211,7 +223,7 @@
               <h3 class="font-medium mt-1">Inception</h3>
               <p class="text-secondary text-sm">2010</p>
             </div>
-          </div>
+          </div> -->
         </div>
       </section>
       <!-- TopRated Movies -->

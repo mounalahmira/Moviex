@@ -16,6 +16,8 @@
     />
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/images/favicon-32x32.png" />
+    <!-- JS -->
+    <script defer src="./js/main.js"></script>
   </head>
 
   <body>
@@ -30,19 +32,10 @@
         <!-- Navigation Links -->
         <ul class="flex items-center gap-10 text-sm">
           <li>
-            <a
-              href="index.html"
-              class="relative py-2 font-semibold text-accent after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-accent"
-            >
-              Home
-            </a>
+            <a id="home" href="index.html" class="page-link "> Home </a>
           </li>
-
           <li>
-            <a
-              href="favorites.html"
-              class="py-2 font-semibold text-secondary transition-colors hover:text-primary"
-            >
+            <a id="favorites" href="favorites.html" class="page-link active">
               Favorites
             </a>
           </li>
@@ -52,6 +45,7 @@
         <div class="hidden md:block"></div>
       </nav>
     </header>
+    <!-- //Header -->
     <main class="mx-5 md:mx-12">
       <section class="favorites">
         <div class="md:flex justify-between items-center">
@@ -105,5 +99,4 @@
       </section> -->
     </main>
   </body>
-  <!-- //Header -->
 </html>

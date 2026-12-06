@@ -31,7 +31,7 @@
         <ul class="flex items-center gap-10 text-sm">
           <li>
             <a
-              href="#"
+              href="index.html"
               class="relative py-2 font-semibold text-accent after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-accent"
             >
               Home
@@ -40,7 +40,7 @@
 
           <li>
             <a
-              href="#"
+              href="favorites.html"
               class="py-2 font-semibold text-secondary transition-colors hover:text-primary"
             >
               Favorites
@@ -52,4 +52,58 @@
         <div class="hidden md:block"></div>
       </nav>
     </header>
-    <!-- //Header -->
+    <main class="mx-5 md:mx-12">
+      <section class="favorites">
+        <div class="md:flex justify-between items-center">
+          <div>
+            <h2 class="font-semibold text-3xl">Your Favorites</h2>
+            <p class="text-secondary my-2">
+              3 saved movies · Great films, all in one place.
+            </p>
+          </div>
+          <button class="btn btn-secondery w-full md:h-fit md:w-fit">
+            Browse movies
+          </button>
+        </div>
+        <div class="mt-7">
+          <article
+            class="p-4 bg-surface border-gray md:grid md:grid-cols-[2.5fr_1fr] md:items-center"
+          >
+            <div class="flex gap-4 items-center">
+              <img
+                class="w-[80px] h-[120px] rounded-sm"
+                src="images/poster.jpeg"
+                alt=""
+              />
+              <div>
+                <h2 class="font-medium text-2xl md:text-4xl">Interstellar</h2>
+                <p class="text-secondary">
+                  <span>2014</span> · <span>8.7</span>/10 · <span>2h 49m</span>
+                </p>
+                <p class="text-secondary">
+                  <span>Science fiction</span> · <span>Adventure</span> ·
+                  <span>Drama</span>
+                </p>
+              </div>
+            </div>
+            <div class="flex mt-2 gap-4 justify-between">
+              <button class="btn btn-secondery w-full md:h-fit">
+                View details
+              </button>
+              <button class="btn btn-secondery w-full md:h-fit">Remove</button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- <section class="no-favorites w-full mt-4 bg-surface border-gray">
+        <div class=" flex flex-col justify-center items-center px-6 py-10 md:mx-auto md:w-4/10 ">
+          <h1 class="font-semibold text-2xl">No favorites yet</h1>
+          <p class="text-center text-secondary">
+            Find a movie you love and select “Add to Favorites”. Your saved movies will appear here.
+          </p>
+        </div>
+      </section> -->
+    </main>
+  </body>
+  <!-- //Header -->
+</html>

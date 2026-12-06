@@ -55,7 +55,7 @@
         @apply border-gray;
     }
 
-    .btn-primary{
+    .btn-search{
         @apply block bg-accent text-background font-medium;
     }
 
@@ -63,8 +63,23 @@
         @apply bg-accent text-background;
     }
     .favorite-btn{
-        @apply text-primary cursor-pointer mr-1 bg-background/50 rounded-sm px-1;
+        @apply text-primary cursor-pointer mr-1 bg-background/50 rounded-sm px-1 transition duration-300 hover:text-accent;
+    }
+
+    .genre-tag {
+        @apply rounded-sm border border-white/10
+               bg-surface px-3 py-2
+               text-xs text-primary;
+    }
+
+    .btn-primary {
+        @apply bg-accent w-full text-background
+               px-5 py-2 rounded-sm
+               font-medium text-sm
+               transition-colors hover:brightness-110;
     }
 
 }
+
+
 

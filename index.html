@@ -50,10 +50,11 @@
         </div>
       </article>
     </template>
-    <!-- Movie Card Template -->
+    <!-- //Movie Card Template -->
+    <!-- Header -->
     <header class="border-b border-white/5">
       <nav
-        class="mx-auto grid h-[108px] max-w-7xl grid-cols-1 content-center gap-5 px-5 md:h-[88px] md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-0 md:px-12"
+        class="mx-auto grid h-27 max-w-7xl grid-cols-1 content-center gap-5 px-5 md:h-22 md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-0 md:px-12"
       >
         <!-- Logo -->
         <a href="#" class="w-fit text-xl font-bold text-accent"> MovieX </a>
@@ -83,8 +84,8 @@
         <div class="hidden md:block"></div>
       </nav>
     </header>
-
-    <main class="mx-5 w-fill md:mx-12">
+    <!-- //Header -->
+    <main class="mx-5 md:mx-12">
       <!-- Hero -->
       <section class="hero gap-5 md:grid md:grid-cols-[2fr_1fr] mt-10">
         <div>
@@ -97,7 +98,7 @@
         </div>
 
         <div
-          class="search-section mt-6 md:mt-2 border-gray flex justify-between rounded-sm bg-surface h-[52px]"
+          class="search-section mt-6 md:mt-2 border-gray flex justify-between rounded-sm bg-surface h-13"
         >
           <input
             class="text-secondary w-full pl-1.5"
@@ -105,7 +106,7 @@
             id="searchInput"
             placeholder="Search movies..."
           />
-          <button class="btn btn-primary" id="searchBtn">Search</button>
+          <button class="btn btn-search" id="searchBtn">Search</button>
         </div>
       </section>
       <!-- Hero -->
@@ -131,7 +132,7 @@
       >
         <img
           class="h-[176px] bg-background md:w-4/10 md:h-[252px] rounded-sm"
-          src=""
+          src="./images/backdrop.jpeg"
           alt="movie"
         />
         <div class="md:w-6/10 flex flex-col gap-2.5 justify-between">
@@ -202,7 +203,7 @@
               </div>
               <img
                 class="w-full h-[216px] bg-surface rounded-sm border-none"
-                src=""
+                src="./images/poster.jpeg"
                 alt=""
               />
             </div>

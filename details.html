@@ -16,6 +16,8 @@
     />
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/images/favicon-32x32.png" />
+    <!-- JS -->
+    <script defer type="module" src="js/details.js"></script>
   </head>
   <body>
     <header class="border-b border-white/5">
@@ -50,93 +52,113 @@
         <div class="hidden md:block"></div>
       </nav>
     </header>
-    <!-- Backdrop Image -->
-    <div class="w-full relative h-55 md:h-64 bg-surface overflow-hidden">
-      <img
-        src="images/backdrop.jpeg"
-        alt=""
-        class="w-full h-full object-cover"
-      />
 
-      <div
-        class="absolute inset-0 bg-gradient-to-t from-background to-transparent"
-      ></div>
-    </div>
+    <main class="movie-details">
+      <!-- Backdrop -->
+      <div class="relative h-55 md:h-64 overflow-hidden bg-surface">
+        <img
+          src="images/backdrop.jpeg"
+          alt=""
+          class="h-full w-full object-cover"
+        />
 
-    <main class="mx-5 max-w-7xl md:mx-auto relative">
-      <section
-        class="relative -top-14 md:px-12 grid grid-cols-[1fr_2fr] grid-rows-[2fr_.5fr_.5fr] gap-4 [grid-template-areas:'poster_info'_'release_release'_'favorite_favorite'] md:grid-cols-[1fr_1.5fr_1.5fr] md:grid-rows-[2fr_1fr] md:[grid-template-areas:'poster_info_release'_'poster_favorite_favorite']"
-      >
-        <!-- Movie Poster -->
-        <figure class="[grid-area:poster] relative z-10">
-          <img
-            src="images/poster.jpeg"
-            alt="Interstellar movie poster"
-            class="w-27.5 h-41.25 md:w-65 md:h-97.5 aspect-2/3 object-cover rounded-sm"
-          />
-        </figure>
         <div
-          class="[grid-area:info] pt-10 flex flex-col justify-center gap-1.5 md:justify-between md:pt-20"
+          class="absolute inset-0 bg-gradient-to-t from-background to-transparent"
+        ></div>
+      </div>
+
+      <article class="relative mx-5 max-w-7xl md:mx-auto">
+        <!-- Movie Header -->
+        <div
+          class="relative -top-14 grid grid-cols-[1fr_2fr] grid-rows-[2fr_.5fr_.5fr] gap-4 px-0 [grid-template-areas:'poster_info'_'release_release'_'favorite_favorite'] md:mx-12 md:grid-cols-[1fr_1.5fr_1.5fr] md:grid-rows-[2fr_1fr] md:[grid-template-areas:'poster_info_release'_'poster_favorite_favorite']"
         >
-          <p class="text-sm font-medium text-secondary uppercase">
-            Movie Details
-          </p>
+          <!-- Poster -->
+          <figure class="[grid-area:poster] relative z-10">
+            <img
+              src="images/poster.jpeg"
+              alt="Interstellar movie poster"
+              class="aspect-2/3 h-41.25 w-27.5 rounded-sm object-cover md:h-97.5 md:w-65"
+            />
+          </figure>
 
-          <h1 class="text-3xl md:text-6xl font-semibold mt-2">Interstellar</h1>
-
-          <!-- Rating -->
-          <p class="text-accent md:text-[18px] font-semibold mt-2">8.7 / 10</p>
-        </div>
-        <!-- Release Date and Duration -->
-        <dl
-          class="[grid-area:release] flex flex-col justify-start text-sm text-secondary md:flex-row md:items-end md:gap-10"
-        >
-          <div>
-            <dt class="sr-only">Release date</dt>
-            <dd>Release date: November 7, 2014</dd>
-          </div>
-
-          <div>
-            <dt class="sr-only">Duration</dt>
-            <dd>Duration: 2h 49m</dd>
-          </div>
-        </dl>
-
-        <div class="[grid-area:favorite] md:flex md:flex-col md:justify-center">
-          <!-- Genres -->
-          <ul class="flex flex-wrap gap-2 mb-4">
-            <li class="genre-tag">Science fiction</li>
-            <li class="genre-tag">Adventure</li>
-            <li class="genre-tag">Drama</li>
-          </ul>
-
-          <!-- Favorite -->
-          <button type="button" class="btn btn-primary md:w-fit">
-            Add to Favorites
-          </button>
-        </div>
-      </section>
-      
-      <div class="md:px-12 mt-4 relative -top-14">
-        <hr class=" border-gray " />
-        <div class="md:grid md:grid-cols-[.7fr_2fr]">
-          <h2 class="font-semibold my-2 text-2xl">About the movie</h2>
-          <div class="md:mt-3">
-            <p class="text-primary/90">
-              With Earth becoming uninhabitable, a former NASA pilot leads a
-              team of explorers through a wormhole in search of a new home for
-              humanity. Their journey across space tests the limits of time,
-              love, and survival.
+          <!-- Movie Information -->
+          <div
+            class="[grid-area:info] flex flex-col justify-center gap-2 pt-10 md:justify-between md:pt-20"
+          >
+            <p class="text-sm font-medium uppercase text-secondary">
+              Movie Details
             </p>
-            <div class="flex flex-col md:items-center md:gap-20 md:flex-row">
-              <p class="text-secondary font-semibold uppercase text-xs my-4">
-                Director
+
+            <h1 class="mt-2 text-3xl font-semibold md:text-6xl">
+              Interstellar
+            </h1>
+
+            <p class="mt-2 text-lg font-semibold text-accent">8.7 / 10</p>
+          </div>
+
+          <!-- Release Information -->
+          <dl
+            class="[grid-area:release] flex flex-col justify-start gap-2 text-sm text-secondary md:flex-row md:items-end md:gap-10"
+          >
+            <div>
+              <dt class="sr-only">Release date</dt>
+              <dd>
+                <span aria-hidden="true">Release date: </span>
+                <time datetime="2014-11-07">November 7, 2014</time>
+              </dd>
+            </div>
+
+            <div>
+              <dt class="sr-only">Duration</dt>
+              <dd>Duration: 2h 49m</dd>
+            </div>
+          </dl>
+
+          <!-- Genres and Favorite -->
+          <div
+            class="[grid-area:favorite] flex flex-col items-start md:justify-center"
+          >
+            <ul class="mb-4 flex flex-wrap gap-2" aria-label="Movie genres">
+              <li class="genre-tag">Science fiction</li>
+              <li class="genre-tag">Adventure</li>
+              <li class="genre-tag">Drama</li>
+            </ul>
+
+            <button type="button" class="btn btn-primary md:w-fit">
+              Add to Favorites
+            </button>
+          </div>
+        </div>
+
+        <!-- Movie Description -->
+        <div class="relative -top-14 mt-4 md:px-12">
+          <hr class="border-gray" />
+
+          <div class="md:grid md:grid-cols-[.7fr_2fr]">
+            <!-- Section Heading -->
+            <h2 class="my-2 text-2xl font-semibold">About the movie</h2>
+
+            <!-- Description and Director -->
+            <div class="md:mt-3">
+              <p class="text-primary/90">
+                With Earth becoming uninhabitable, a former NASA pilot leads a
+                team of explorers through a wormhole in search of a new home for
+                humanity. Their journey across space tests the limits of time,
+                love, and survival.
               </p>
-              <p class="text-primary font-medium">Christopher Nolan</p>
+
+              <div
+                class="my-4 flex flex-col md:flex-row md:items-center md:gap-20"
+              >
+                <p class="text-xs font-semibold uppercase text-secondary">
+                  Director
+                </p>
+                <p class="font-medium text-primary">Christopher Nolan</p>
+              </div>
             </div>
           </div>
         </div>
-      </div>
+      </article>
     </main>
   </body>
 </html>

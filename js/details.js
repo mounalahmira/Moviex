@@ -140,7 +140,6 @@ async function loadMovieDetails() {
     const movie = await fetchMovies(`/movie/${movieId}`);
 
     displayMovieDitails(movie, movieDetails);
-    // console.log(movie);
   } catch (error) {
     console.error(error);
   }

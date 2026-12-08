@@ -63,7 +63,7 @@
         @apply bg-accent text-background;
     }
     .favorite-btn{
-        @apply text-primary cursor-pointer mr-1 bg-background/50 rounded-sm px-1 transition duration-300 hover:text-accent;
+        @apply text-primary cursor-pointer mr-1 rounded-sm px-1 transition duration-300 hover:text-primary;
     }
 
     .genre-tag {
